@@ -40,10 +40,15 @@ MMT/
 - Các máy tính tham gia cần nằm trong **cùng mạng LAN** hoặc kết nối chung một phòng mạng LAN ảo (ví dụ: **Radmin VPN**).
 
 ### 2. Cài đặt
-Tải hoặc clone mã nguồn về máy và di chuyển vào thư mục `MMT`:
+Tải hoặc clone mã nguồn về máy và di chuyển vào thư mục bạn muốn ví dụ như là `MMT`:
 
 ```bash
 cd MMT
+```
+rồi Git Bash tại thư mục đó:
+
+```bash
+git clone https://github.com/Du123-bot/Socket_Programing.git
 ```
 
 Kiểm tra phiên bản Python:
